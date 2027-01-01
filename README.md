@@ -11,9 +11,6 @@ A responsive handmade-crochet brand landing page built with **plain HTML, CSS an
 - Responsive Home, Shop, Our Story and footer sections.
 - Mobile hamburger navigation and smooth section scrolling.
 - Product cards with photos and sample prices.
-- The exact generated LOTA homepage background at `public/images/lota-hero-background.png`.
-- Your transparent crochet-hooks and yarn-ball images in `public/images/story/`.
-- Recreated LOTA yarn-inspired SVG wordmark.
 - CSS animations and responsive layouts.
 
 ## Project structure
@@ -40,4 +37,4 @@ lota-vanilla/
             └── yarn-balls.png
 ```
 
-[Live Demo]()
+[Live Demo](https://lota-crochet.netlify.app/)
